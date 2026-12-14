@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/secondNextJs/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/secondNextJs/_next/static/chunks/37dq2-no7p0bo.js"
+9:"/secondNextJs/_next/static/chunks/09qqg9qub05n8.js"
+a:I[47603,["$2","$8","$9"],"default"]
+b:I[5500,["$2","$8","$9"],"Image"]
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2"],"IconMark"]
+:HL["/secondNextJs/_next/static/chunks/2eqi6rzh9_4zb.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mainDiv","children":["$","$La",null,{"children":["$","main",null,{"children":["$","section",null,{"className":"breathNatural","children":[["$","div",null,{"className":"BreathNatural_h1pClientWrapper","children":[["$","div",null,{"className":"breathNatural_h1p","children":[["$","h1",null,{"children":"Breath Natural"}],["$","p",null,{"children":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}],["$","div",null,{"className":"breathNatural_buttonWrapper","children":[["$","button",null,{"className":"button","children":["$","span",null,{"children":"Explore"}]}],["$","button",null,{"className":"button liveDemoButton","children":["$","span",null,{"children":["$","svg",null,{"width":"20","height":"21","viewBox":"0 0 20 21","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":["$","path",null,{"d":"M17.8062 7.83215C19.8568 8.97662 19.8568 11.9269 17.8062 13.0714L4.46204 20.5189C2.46235 21.63498.47894e-07 20.1893 9.47995e-07 17.8992L1.59907e-06 3.00433C1.69917e-06 0.714289 2.46235 -0.731338 4.462030.384696L17.8062 7.83215Z","fill":"currentcolor"}]}]}]}],["$","span",null,{"children":"Live Demo..."}]]}]]}],["$","div",null,{"className":"matteCard clientReview","children":[["$","div",null,{"children":[["$","$Lb",null,{"alt":"Photo of a woman","src":{"src":"/secondNextJs/_next/static/media/AlinaPatel.2sdzbttqcwb7c.png","width":120,"height":120,"blurWidth":8,"blurHeight":8,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABE0lEQVR42gEIAff+AAMCAgI4MitBrq6hvqmooPY0Pkz2EyM0vwkOFEEAAQECADQsJ0GvnovaraKU/3tycf9GSVP/JTBE/ycpOdoMDRJBAJiQiL+/t6z/loR6/4loZP9qV1j/UklR/y4uQf8tMD2+AMq5rfbRzL7/y7Sm/8+clP9+Y2P/WFJZ/2dja/9lWWL2ALCimPbGv7D/qpWI/8SXif9rU1X/XE9W/5d0b/9pRU32AH91b76+sKP/j29r/7qGdf93UlX/WzxI/11ES/9hUE2/ADYxLkGCZWHacEZN/7SFf/+TZWT/c1RU/3JkYto4MS1BAAICAgIbEhRBTTg8v0ZCUfZSP032UTZBviMfIEEDAwICr+B7h9FgNjAAAAAASUVORK5CYII="},"width":60,"height":60}],["$","div",null,{"className":"clientReview_nameStars","children":[["$","p",null,{"children":"Alina Patel"}],["$","svg",null,{"width":"98","height":"15","viewBox":"0 0 98 15","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":[["$","path",null,{"d":"M7.5 0L9.18386 5.18237H14.6329L10.2245 8.38525L11.9084 13.5676L7.5 10.3647L3.09161 13.5676L4.77547\r\n\n                8.38525L0.367076 5.18237H5.81614L7.5 0Z","fill":"#FFF84E"}],["$","path",null,{"d":"M30.5 0L32.1839 5.18237H37.6329L33.2245 8.38525L34.9084 13.5676L30.5 10.3647L26.0916 13.5676L27.7755\r\n\n                8.38525L23.3671 5.18237H28.8161L30.5 0Z","fill":"#FFF84E"}],"$Lc","$Ld","$Le"]}]]}]]}],"$Lf"]}]]}],"$L10"]}]}]}]}],["$L11","$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/secondNextJs/_next/static/chunks/2eqi6rzh9_4zb.css","precedence":"next"}],["$","script","script-0",{"src":"/secondNextJs/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Planto."}],["$","meta","1",{"name":"description","content":"My portfolio website about plants"}],["$","link","2",{"rel":"icon","href":"/secondNextJs/favicon.ico?favicon.06frbbjqjermv.ico","sizes":"105x105","type":"image/x-icon"}],["$","$L1a","3",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$6"}},"a":"$@1c","u":"$@1d","b":"iR97bxJGiYzwEuPtFygfy"}
+1e:I[53509,["$2","$8","$9"],"default"]
+1f:I[97367,["$2"],"OutletBoundary"]
+c:["$","path",null,{"d":"M52.5 0L54.1839 5.18237H59.6329L55.2245 8.38525L56.9084 13.5676L52.5 10.3647L48.0916 13.5676L49.7755\r\n\n                8.38525L45.3671 5.18237H50.8161L52.5 0Z","fill":"#FFF84E"}]
+d:["$","path",null,{"d":"M75.5 0L77.1839 5.18237H82.6329L78.2245 8.38525L79.9084 13.5676L75.5 10.3647L71.0916 13.5676L72.7755\r\n\n               8.38525L68.3671 5.18237H73.8161L75.5 0Z","fill":"#FFF84E"}]
+e:["$","path",null,{"d":"M98 0L97.9999 5.34752V9.28681L98 10.695L93.0557\r\n\n              14L94.9443 8.65248L90 5.34752H96.1115L98 0Z","fill":"#FFF84E"}]
+f:["$","p",null,{"className":"clientReview_description","children":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt..."}]
+10:["$","$L1e",null,{}]
+11:["$","script","script-0",{"src":"/secondNextJs/_next/static/chunks/37dq2-no7p0bo.js","async":true}]
+12:["$","script","script-1",{"src":"/secondNextJs/_next/static/chunks/09qqg9qub05n8.js","async":true}]
+13:["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+6:300
+20:null
+1d:true
+6:C
+1c:0
+5:"$undefined"
+1b:"$undefined"
+14:"$undefined"
